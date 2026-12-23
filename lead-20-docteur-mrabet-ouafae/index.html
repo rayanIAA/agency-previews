@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Docteur Mrabet Ouafae</title>
+	<style>
+		* {
+			box-sizing: border-box;
+		}
+		body {
+			margin: 0;
+			font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+			color: #333;
+			line-height: 1.6;
+		}
+		header {
+			background: #f8f8f8;
+			position: sticky;
+			top: 0;
+			z-index: 1000;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: 1rem 2rem;
+			transition: background 0.3s;
+		}
+		header:hover {
+			background: #eaeaea;
+		}
+		.logo {
+			font-size: 1.5rem;
+			font-weight: bold;
+		}
+		.whatsapp-cta {
+			background: #25d366;
+			color: white;
+			border: none;
+			padding: 0.75rem 1.25rem;
+			border-radius: 5px;
+			font-size: 1rem;
+			text-decoration: none;
+			transition: background 0.3s;
+		}
+		.whatsapp-cta:hover {
+			background: #1e9f5f;
+		}
+		.hero {
+			text-align: center;
+			padding: 4rem 2rem;
+			background: #fff;
+		}
+		.hero h1 {
+			font-size: 2.5rem;
+			margin-bottom: 1rem;
+		}
+		.hero p {
+			font-size: 1.2rem;
+			max-width: 600px;
+			margin: 0 auto 2rem;
+		}
+		.services {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			padding: 2rem 1rem;
+			gap: 1.5rem;
+		}
+		.service {
+			flex: 1 1 250px;
+			text-align: center;
+			background: #f0f0f0;
+			border-radius: 8px;
+			padding: 1.5rem;
+			box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+			transition: transform 0.2s;
+		}
+		.service:hover {
+			transform: translateY(-5px);
+		}
+		.service svg {
+			width: 40px;
+			height: 40px;
+			margin-bottom: 1rem;
+			fill: #25d366;
+		}
+		.service h3 {
+			font-size: 1.2rem;
+			margin-bottom: 0.5rem;
+		}
+		.service p {
+			font-size: 0.9rem;
+			color: #555;
+		}
+		.trust {
+			padding: 2rem 1rem;
+			background: #f9f9f9;
+		}
+		.trust h2 {
+			text-align: center;
+			font-size: 1.5rem;
+			margin-bottom: 1.5rem;
+		}
+		.trust .item {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			margin-bottom: 1rem;
+		}
+		.trust .item span {
+			font-weight: bold;
+		}
+		.contact {
+			padding: 2rem 1rem;
+			background: #fff;
+		}
+		.contact h2 {
+			text-align: center;
+			font-size: 1.5rem;
+			margin-bottom: 1.5rem;
+		}
+		.contact .info {
+			display: flex;
+			justify-content: space-between;
+			flex-wrap: wrap;
+			max-width: 600px;
+			margin: 0 auto;
+		}
+		.contact .info p {
+			font-size: 0.9rem;
+			color: #555;
+		}
+		.contact .info .phone {
+			font-size: 1.2rem;
+			font-weight: bold;
+		}
+		.contact .info .hours {
+			margin-top: 0.5rem;
+		}
+		.contact .info .location {
+			margin-top: 1rem;
+		}
+		.contact .info .location p {
+			font-size: 0.9rem;
+		}
+		.contact .whatsapp {
+			margin-top: 1rem;
+		}
+		.contact .whatsapp a {
+			background: #25d366;
+			color: white;
+			padding: 0.75rem 1.25rem;
+			border: none;
+			border-radius: 5px;
+			font-size: 1rem;
+			text-decoration: none;
+			transition: background 0.3s;
+		}
+		.contact .whatsapp a:hover {
+			background: #1e9f5f;
+		}
+		/* Mobile */
+		@media (max-width: 600px) {
+			.services {
+				flex-direction: column;
+				align-items: center;
+			}
+			.service {
+				width: 100%;
+			}
+			.contact .info {
+				flex-direction: column;
+				align-items: center;
+			}
+		}
+		/* Floating WhatsApp button */
+		.whatsapp-float {
+			position: fixed;
+			bottom: 20px;
+			right: 20px;
+			background: #25d366;
+			color: white;
+			border: none;
+			padding: 0.75rem 1.25rem;
+			border-radius: 50%;
+			font-size: 1.2rem;
+			text-decoration: none;
+			z-index: 1001;
+			transition: background 0.3s;
+		}
+		.whatsapp-float:hover {
+			background: #1e9f5f;
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<div class="logo">Docteur Mrabet Ouafae</div>
+		<a href="https://wa.me/212537741111" class="whatsapp-cta">WhatsApp</a>
+	</header>
+	<section class="hero">
+		<h1>Soins dentaires de qualité à Témara</h1>
+		<p>Des soins dentaires professionnels et personnalisés pour tous les âges et besoins.</p>
+		<a href="https://wa.me/212537741111" class="whatsapp-cta">WhatsApp</a>
+	</section>
+	<section class="services">
+		<div class="service">
+			<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				<path d="M12 10V14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				<path d="M12 16V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+			</svg>
+			<h3>Endo-tooth</h3>
+			<p>Traitement des problèmes dentaires complexes.</p>
+		</div>
+		<div class="service">
+			<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				<path d="M12 10V14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				<path d="M12 16V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+			</svg>
+			<h3>Prothèse dentaire</h3>
+			<p>Remplissage et remplacement de dents manquantes.</p>
+		</div>
+		<div class="service">
+			<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				<path d="M12 10V14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				<path d="M12 16V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+			</svg>
+			<h3>Orthodontie</h3>
+			<p>Alignement et correction des dents.</p>
+		</div>
+		<div class="service">
+			<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				<path d="M12 10V14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				<path d="M12 16V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+			</svg>
+			<h3>Chirurgie dentaire</h3>
+			<p>Opérations et interventions dentaires spécialisées.</p>
+		</div>
+	</section>
+	<section class="trust">
+		<h2>Pourquoi nous choisir</h2>
+		<div class="item"><span>✔</span> Soins dentaires de qualité</div>
+		<div class="item"><span>✔</span> Équipe professionnelle</div>
+		<div class="item"><span>✔</span> Disponibilité 7 jours sur 7</div>
+		<div class="item"><span>✔</span> Services à Témara</div>
+	</section>
+	<section class="contact">
+		<h2>Contact et localisation</h2>
+		<div class="info">
+			<p><span class="phone">+212 5 37 74 11 11</span></p>
+			<p class="hours">Du lundi au dimanche : 8h00 à 19h00</p>
+			<p class="location">Témara, Maroc</p>
+		</div>
+		<a href="https://wa.me/212537741111" class="whatsapp">WhatsApp</a>
+		<a href="https://wa.me/212537741111" class="whatsapp-float">WhatsApp</a>
+	</section>
+</body>
+</html>
